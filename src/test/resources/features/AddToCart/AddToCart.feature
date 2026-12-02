@@ -1,13 +1,9 @@
- Feature:
+@needsLogin
+Feature:
   As a user
   i want to add a product
-  so that i can view it in the cart
+  so that i can view it in the cart for checkout
 
-   Background:
-     Given i am on the Login Page
-     When i enter my email address "standard_user" and my password "secret_sauce"
-     And i click the sign in button
-     Then i should be redirected to the SauceDemo homepage
   @HappyPath
   Scenario:
     Given i am on the Product Page
