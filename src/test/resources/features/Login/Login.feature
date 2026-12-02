@@ -1,7 +1,7 @@
 Feature: User Login
   As a User
-  i want to login
-  so that i can access the SauceDemo Site under my account
+  I want to login
+  So that i can access the SauceDemo Site under my account
 
   @HappyPath
   Scenario Outline:
