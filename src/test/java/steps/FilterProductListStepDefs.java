@@ -1,28 +1,23 @@
 package steps;
-
-import io.cucumber.java.PendingException;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import net.serenitybdd.junit5.SerenityJUnit5Extension;
 import net.thucydides.core.annotations.Managed;
 import org.junit.jupiter.api.extension.ExtendWith;
-import org.mockito.ArgumentMatchers;
-import org.openqa.selenium.WebElement;
 import pages.FilterProductListPage;
 
 import java.util.Arrays;
-import java.util.Collection;
 import java.util.Collections;
 import java.util.List;
 
 import static org.hamcrest.MatcherAssert.assertThat;
 import static org.hamcrest.Matchers.*;
-import static org.mockito.ArgumentMatchers.matches;
 
 @ExtendWith(SerenityJUnit5Extension.class)
 public class FilterProductListStepDefs {
 
+    @Managed
     FilterProductListPage filterProductListPage;
 
     private String sortBy = "";
