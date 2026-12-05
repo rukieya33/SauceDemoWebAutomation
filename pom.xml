@@ -10,7 +10,7 @@
     <maven.compiler.source>26</maven.compiler.source>
     <maven.compiler.target>26</maven.compiler.target>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <serenity.version>3.9.8</serenity.version>
+    <serenity.version>4.0.0</serenity.version>
     <cucumber.version>7.13.0</cucumber.version>
     <junit.version>5.9.3</junit.version>
   </properties>
@@ -99,6 +99,12 @@
 
     <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-web</artifactId></dependency>
     <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-jdbc</artifactId></dependency>
+    <dependency>
+      <groupId>net.serenity-bdd</groupId>
+      <artifactId>serenity-model</artifactId>
+      <version>4.2.8</version>
+      <scope>test</scope>
+    </dependency>
 
   </dependencies>
   <build><plugins>
