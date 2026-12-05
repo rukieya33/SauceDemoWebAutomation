@@ -1,5 +1,6 @@
 package steps;
 
+import io.cucumber.java.PendingException;
 import io.cucumber.java.en.And;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
@@ -35,5 +36,15 @@ public class LoginStepDefs {
 
     @Then("i should be redirected to the SauceDemo homepage")
     public void iShouldBeRedirectedToTheSauceDemoHomepage() {  assertThat(loginPage.getDriver().getCurrentUrl(), is("https://www.saucedemo.com/inventory.html"));
+    }
+
+    @Then("i should not be redirected to the SauceDemo homepage")
+    public void iShouldNotBeRedirectedToTheSauceDemoHomepage() {
+        assertThat(loginPage.getDriver().getCurrentUrl(), is("https://www.saucedemo.com/"));
+    }
+
+    @And("i should see an error message saying {string}")
+    public void iShouldSeeAnErrorMessageSaying(String arg0) {
+       assertThat(loginPage.getErrorMessage(), is("Epic sadface: Username and password do not match any user in this service"));
     }
 }
