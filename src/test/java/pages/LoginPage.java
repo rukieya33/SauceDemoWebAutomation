@@ -18,6 +18,9 @@ public class LoginPage extends PageObject {
     @FindBy(id = "login-button")
     private WebElement signInSubmit;
 
+    @FindBy(className = "error-message-container")
+    private WebElement errorMessage;
+
     public void setLoginDetails(String email, String password ){
         authEmail.sendKeys(email);
         authPassword.sendKeys(password);
@@ -25,5 +28,9 @@ public class LoginPage extends PageObject {
 
     public void signIn(){
         signInSubmit.click();
+    }
+
+    public String getErrorMessage(){
+        return errorMessage.getText();
     }
 }
